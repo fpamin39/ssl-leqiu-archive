@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>索引 · 乐球体育整理笔记</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f9fafb;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            color: #1f2937;
+            line-height: 1.7;
+            padding: 2.5rem 1.25rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .page {
+            max-width: 720px;
+            width: 100%;
+            background: #ffffff;
+            padding: 2.8rem 2.2rem;
+            border-radius: 24px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.02), 0 1px 4px rgba(0,0,0,0.04);
+            transition: box-shadow 0.2s;
+        }
+
+        @media (max-width: 520px) {
+            body {
+                padding: 1.2rem 0.8rem;
+            }
+            .page {
+                padding: 2rem 1.4rem;
+                border-radius: 18px;
+            }
+        }
+
+        /* 标题层级 — 极简克制 */
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+            margin-bottom: 0.15rem;
+            color: #111827;
+        }
+
+        .subhead {
+            font-size: 1rem;
+            color: #6b7280;
+            border-bottom: 1px solid #e5e7eb;
+            padding-bottom: 1.4rem;
+            margin-bottom: 2rem;
+            font-weight: 400;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            font-weight: 500;
+            margin: 2rem 0 0.8rem 0;
+            color: #1f2937;
+            letter-spacing: -0.01em;
+        }
+
+        h3 {
+            font-size: 1rem;
+            font-weight: 500;
+            margin: 1.8rem 0 0.5rem 0;
+            color: #374151;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            font-size: 1rem;
+            color: #374151;
+        }
+
+        .hero-short {
+            font-size: 1.15rem;
+            color: #1e3a5f;
+            background: #f1f5f9;
+            padding: 1.25rem 1.5rem;
+            border-radius: 16px;
+            margin: 0.2rem 0 2rem 0;
+            border-left: 4px solid #9aa9b9;
+            line-height: 1.65;
+        }
+
+        .feature-list {
+            list-style: none;
+            margin: 0 0 1.8rem 0;
+            padding: 0;
+        }
+
+        .feature-list li {
+            display: flex;
+            gap: 0.6rem;
+            align-items: flex-start;
+            padding: 0.6rem 0;
+            border-bottom: 1px solid #f1f3f5;
+            font-size: 0.98rem;
+        }
+
+        .feature-list li::before {
+            content: "·";
+            font-weight: 600;
+            color: #4b7a9c;
+            flex-shrink: 0;
+            font-size: 1.2rem;
+            line-height: 1;
+            margin-top: 0.1rem;
+        }
+
+        .card-quiet {
+            background: #f8fafc;
+            border-radius: 16px;
+            padding: 1.4rem 1.6rem;
+            margin: 2rem 0 1.8rem 0;
+            font-size: 0.95rem;
+            color: #1f2937;
+            border: 1px solid #edf1f5;
+        }
+
+        .card-quiet p {
+            margin-bottom: 0.6rem;
+        }
+
+        .faq-summary {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin: 2rem 0 1.2rem;
+        }
+
+        .faq-item {
+            padding: 0.6rem 0;
+            border-bottom: 1px dashed #e2e6ea;
+        }
+
+        .faq-item strong {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 0.2rem;
+            color: #1f2937;
+        }
+
+        .faq-item span {
+            color: #4b5563;
+            font-size: 0.95rem;
+        }
+
+        .gentle-close {
+            margin-top: 2.4rem;
+            padding-top: 1.4rem;
+            border-top: 1px solid #e5e7eb;
+            font-size: 0.95rem;
+            color: #6b7280;
+            line-height: 1.6;
+        }
+
+        a {
+            color: #1e4b6e;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.15s;
+        }
+
+        a:hover {
+            border-bottom-color: #1e4b6e;
+        }
+
+        .inline-link {
+            font-weight: 400;
+        }
+
+        .small-note {
+            color: #9ca3af;
+            font-size: 0.85rem;
+            margin-top: 1.8rem;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #edf2f6;
+            margin: 1.6rem 0;
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <!-- 开场短句 -->
+    <h1>信息索引 · 乐球</h1>
+    <div class="subhead">从资料整理与线索归档的视角，重读一个体育内容平台</div>
+
+    <div class="hero-short">
+        梳理、归类、对照。一份关于「乐球体育」的笔记，不求全面，但求清晰。
+    </div>
+
+    <!-- 承接段落：交代整理动机 -->
+    <p>
+        在接触一个信息平台时，我习惯先做一次静态的观察：看它的内容结构、分类逻辑、信息密度，以及它试图为访问者解决什么问题。这种整理式的浏览，往往比直接使用更能理解一个产品的底色。下面这些条目，就是在翻阅 <strong>乐球体育</strong> 的过程中，随手记下的观察与索引。
+    </p>
+
+    <!-- 特点列表：平实的结构化笔记 -->
+    <h2>从结构中看到的特点</h2>
+    <ul class="feature-list">
+        <li><strong>内容品类集中</strong> —— 围绕体育赛事资讯展开，以足球、篮球及相关数据为重心，信息层级清晰，没有过多分支分散注意力。</li>
+        <li><strong>更新节奏稳定</strong> —— 从时间戳和条目密度来看，内容产出保持日常更新，可作为一个稳定的信息参考源。</li>
+        <li><strong>界面干扰较少</strong> —— 没有频繁的弹窗或过度广告，信息呈现相对干净，符合阅读型站点的习惯。</li>
+        <li><strong>分类与标签</strong> —— 赛事、球队、联赛等维度均有独立入口，适合按需索引，而不是被动接收推送。</li>
+        <li><strong>链接结构直接</strong> —— 站内跳转逻辑简单，没有深层嵌套，对资料整理者友好。</li>
+    </ul>
+
+    <!-- 一个安静的卡片，作为场景补充 -->
+    <div class="card-quiet">
+        <p><strong>使用场景举例</strong> —— 假设你要快速回顾某场联赛的近期比分，或者想了解一支球队的赛程密度，直接通过分类入口查找，比依赖社交媒体的碎片信息更有效率。这也是我把它放进整理清单的原因。</p>
+    </div>
+
+    <!-- FAQ 摘要 —— 从索引者角度回答常见问题 -->
+    <h3>常见疑问 · 索引摘要</h3>
+    <div class="faq-summary">
+        <div class="faq-item">
+            <strong>这是一个怎样的站点？</strong>
+            <span>以体育赛事信息为主的索引型平台，内容偏重数据、赛程与资讯整理。</span>
+        </div>
+        <div class="faq-item">
+            <strong>适合哪些人浏览？</strong>
+            <span>日常关注体育动态、需要快速查阅赛事信息的用户，以及习惯做信息归档的整理型读者。</span>
+        </div>
+        <div class="faq-item">
+            <strong>信息可信度如何？</strong>
+            <span>基于公开赛事数据与资讯汇总，建议重要决策以官方发布为准，本站仅作为信息索引参考。</span>
+        </div>
+    </div>
+
+    <!-- 自然嵌入链接的句子（唯一 a 标签，可见文本必须为「乐球体育」） -->
+    <p>
+        如果你对体育资讯索引感兴趣，不妨将 <a href="https://ssl-leqiu.com">乐球体育</a> 放进你的书签收藏夹，作为日常信息比对的一个安静角落。
+    </p>
+
+    <!-- 温和结尾 -->
+    <div class="gentle-close">
+        <p>整理笔记的价值，不在于涵盖所有，而在于提供一个可以随时返回的起点。以上内容仅基于公开页面结构与信息分类所做的个人记录，不代表官方立场，也不构成任何使用建议。希望这份索引能为你提供一点微小的参考。</p>
+        <p style="margin-top:0.6rem;">—— 整理于一次静默浏览之后</p>
+    </div>
+
+    <hr>
+    <div class="small-note">
+        本文档为独立整理，与乐球体育无直接关联。内容仅供学习与信息索引参考。
+    </div>
+
+</div>
+</body>
+</html>
